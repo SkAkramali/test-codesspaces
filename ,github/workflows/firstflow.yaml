@@ -1,9 +1,13 @@
+
 name: first-workflow
-on: push
+
+on:
+  push:
 
 jobs:
   echo:
     runs-on: ubuntu-latest
+
     steps:
-      - name: show the trigger
-        run: echo "i am been triggered by a(n) ${{github.even_name}}even."
+      - name: Show the trigger
+        run: echo "I have been triggered by a(n) ${{ github.event_name }} event."
